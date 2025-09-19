@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/types.ts","./src/vite-env.d.ts","./src/stores/accounts.ts","./src/app.vue","./src/components/accountrow.vue","./src/components/accountsform.vue"],"version":"5.8.3"}
